@@ -15,5 +15,5 @@ Strategy research, class/seed performance grids, stage/save ladders, inventory
 feedback/trainer tools and advanced death-analysis/export work are **PARKED**.
 Existing code, branches, docs/plans and evidence are preserved reference material,
 not automatic authorization to resume. Future experiments may be separately
-owner-directed in better-borg-c or independent borg-rs; no code/task migration
+owner-directed in patched-borg-c or independent borg-rs; no code/task migration
 or Rust polling/dispatch is authorized here.

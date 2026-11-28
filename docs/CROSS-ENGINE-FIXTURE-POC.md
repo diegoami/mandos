@@ -8,7 +8,7 @@ The original native CBUG-0066 nine-case fixture is the authority. The native
 producer runs actual original and corrected C code and exports observed entry
 facts, candidate-evaluation answers and selected actions. The shared contract,
 actual corpus and orchestration comparator belong to the parent workspace; the
-native exporter belongs to better-borg-c. Original C source/proposal ownership
+native exporter belongs to patched-borg-c. Original C source/proposal ownership
 remains in neo-angband-tracker.
 
 ## Run the TypeScript adapter

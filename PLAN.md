@@ -12,7 +12,7 @@ The current scope is [181](https://github.com/diegoami/mandos/issues/181) and
    proves a fix or requires an extra enhancement.
 3. Prioritize known port parity fixes and their applicable verified adoption.
    Before NEW C code, pass [the classified port-first gate](docs/C-MILESTONE-ADOPTION.md).
-   C intake follows reviewed immutable better-borg-c milestones through
+   C intake follows reviewed immutable patched-borg-c milestones through
    [203](https://github.com/diegoami/mandos/issues/203), not per-source mirrors
    or moving main. Original C defects remain canonical in the engine/C tracker;
    native owns per-bug follow-up, while Mandos assesses/translates the milestone.
@@ -31,7 +31,7 @@ The current scope is [181](https://github.com/diegoami/mandos/issues/181) and
    Lab deployment/private backup is separate authorization.
 7. Preserve historical records and experimental code/branches. Stage/save-ladder
    research, broad cohorts, trainer and advanced death-analysis work stay parked.
-   Future experiments require their own owner-directed better-borg-c or borg-rs
+   Future experiments require their own owner-directed patched-borg-c or borg-rs
    session; no automatic migration or Rust polling/dispatch.
 8. Update owner issues/checkpoint36 at merge/stop. Parent applies the reviewed
    [open-issue recommendations](docs/tasks/mandos-scope-181.md); do not close
@@ -99,6 +99,6 @@ The [cross-engine fixture POC](docs/CROSS-ENGINE-FIXTURE-POC.md) compares the
 actual inherited backup selector with native-observed inputs and an explicitly
 unshipped diagnostic C82 overlay. It adopts no C fix, changes no Borg behaviour,
 and does not complete milestone203. The parent owns the common contract and
-comparator; native better-borg-c owns its actual before/fixed exporter. No world,
+comparator; native patched-borg-c owns its actual before/fixed exporter. No world,
 damage, complete fix-set or seed equivalence is claimed. Existing main C9,
 comparison tags, ordinary runners and records remain unchanged.

@@ -5,7 +5,7 @@ Canonical source defects live in our repair forks:
 - diegoami/neo-angband-tracker: original C Borg/C game and Neo engine defects.
 
 Mandos owns its own bugs and applicable verified consumer adoption. Native
-better-borg-c applies/reviews C fixes and owns per-bug native/upstream follow-up.
+patched-borg-c applies/reviews C fixes and owns per-bug native/upstream follow-up.
 Mandos's C unit of work is a REVIEWED immutable native milestone through
 [203](https://github.com/diegoami/mandos/issues/203), not per-source mirrors.
 [The C contract](C-MILESTONE-ADOPTION.md) defines the port-first gate, independent

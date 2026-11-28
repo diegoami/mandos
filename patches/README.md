@@ -4,7 +4,7 @@ This directory owns Mandos consumer correction units and named package/plugin/la
 receipts. Canonical source defects/proposals live in the two tracker forks.
 Source repair issues have no consumer carry/fixed labels. Neo engine/port
 consumers retain their existing lifecycle. C-origin work follows reviewed native
-better-borg-c milestones through203, not per-source Mandos status mirrors;
+patched-borg-c milestones through203, not per-source Mandos status mirrors;
 native/source owners maintain per-bug upstream state.
 
 ## Published core patch removal units

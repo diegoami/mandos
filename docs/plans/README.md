@@ -7,5 +7,5 @@ stage/save ladders and advanced feedback/death research are parked.
 
 Do not resume a plan, change default dependencies, or transfer its tasks/code
 because it is present here. Future experimental work requires independent owner
-authorization in better-borg-c or borg-rs; no automatic migration, Rust polling
+authorization in patched-borg-c or borg-rs; no automatic migration, Rust polling
 or Rust dispatch is implied. Existing evidence and implementations remain intact.

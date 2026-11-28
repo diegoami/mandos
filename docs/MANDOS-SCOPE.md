@@ -15,7 +15,7 @@ it changes no gameplay or parked-work authorization.
    Fixed seeds are useful regression fixtures, not a mandate for broad cohorts.
 3. Apply the smallest applicable correction with provenance and a removal unit.
    Port/Neo engine/C source repairs stay with their source owners. C intake is
-   a reviewed immutable better-borg-c milestone after port-gate clearance, with
+   a reviewed immutable patched-borg-c milestone after port-gate clearance, with
    independent TS applicability/proof. Do not open per-source Mandos C mirrors;
    the faithful port is not a C-correction translation service.
 4. Verify the supported package/plugin and affected basic gameplay path. Keep
@@ -88,7 +88,7 @@ part of mixed stall issue56 stay active correctness work. Park only56's advanced
 replay/dossier expansion. Operational OAuth/backup issue52 stays a distinct owner
 follow-up; no private action is authorized by a documentation change.
 
-Future experiments may be pursued in better-borg-c or independent borg-rs only
+Future experiments may be pursued in patched-borg-c or independent borg-rs only
 through their own owner authorization. Do not move Mandos code/tasks, adopt native
 save/timing semantics, poll Rust or dispatch a Rust worker automatically.
 

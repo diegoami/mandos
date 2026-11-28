@@ -306,7 +306,7 @@ The operational model is coherent:
   `upstream-watch`.
 - **C landing page.** It points to the issue list rather than keeping its own live
   status list.
-- **Future product.** better-borg-c is correctly kept as a discussed future convention
+- **Future product.** patched-borg-c is correctly kept as a discussed future convention
   (dossier §2.5). Nothing in the repositories implements it.
 
 The gaps are operational, not conceptual: automation containment (R1), one stale
@@ -359,7 +359,7 @@ entry document (R2), and the honesty and durability of the records (R3, R4, R5).
   This is by design, but the owner should accept it explicitly.
 - **Future upstream merges.** They will keep importing new inherited workflows, as R1
   shows. Every sync needs a workflow and trigger audit before it is pushed.
-- **better-borg-c** (discussed, not implemented). If it is created, make its
+- **patched-borg-c** (discussed, not implemented). If it is created, make its
   "imported from C history" origin explicit, so that GitHub fork-network rules and
   the one-fork constraint do not push it into the tracker fork. Give it its own
   consumer-state labels. It must never put consumer tags on neo-angband-tracker

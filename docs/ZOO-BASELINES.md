@@ -2,7 +2,7 @@
 
 Owner [task #215](https://github.com/diegoami/mandos/issues/215) adds two
 harness-bearing snapshots. These are not full Mandos main and neither carries
-our translations of original-C/better-borg-c corrections. Existing tags are
+our translations of original-C/patched-borg-c corrections. Existing tags are
 immutable and remain available.
 
 | New tag | Frozen Borg policy source |

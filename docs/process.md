@@ -64,7 +64,7 @@ with a ready-to-paste read-only prompt in migrations/review.md.
 ## Reviewed native C milestone intake
 
 [The C milestone contract](C-MILESTONE-ADOPTION.md) is authoritative for C only.
-Canonical original-C defects remain in neo-angband-tracker. Native better-borg-c
+Canonical original-C defects remain in neo-angband-tracker. Native patched-borg-c
 applies/reviews fixes and owns its per-bug upstream/adoption follow-up. Mandos
 uses one adoption issue per REVIEWED immutable milestone, currently
 [203's cumulative M3 target](https://github.com/diegoami/mandos/issues/203), not
