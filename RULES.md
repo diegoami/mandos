@@ -59,9 +59,9 @@
     local process defaults. Current source/issue evidence overrides old history.
 
 13. C translation remains Mandos work, but intake follows REVIEWED immutable
-    better-borg-c milestones, not individual neo-angband-tracker proposals or
+    patched-borg-c milestones, not individual neo-angband-tracker proposals or
     moving native main. Canonical C defects stay in the source tracker; native
-    better-borg-c owns per-bug native/upstream follow-up. Read
+    patched-borg-c owns per-bug native/upstream follow-up. Read
     docs/C-MILESTONE-ADOPTION.md and landing203 before selection.
     One adoption issue per reviewed milestone records per-fix TS applicability,
     existing equivalence, independent translations/proof/removal units and tests.
@@ -83,7 +83,7 @@
     optional reference, not routine startup or upgrade prerequisites.
     Acknowledgement is not resolution; no unattended-monitoring claim.
 15. Preserve all applied bug fixes and historical code/evidence/branches when
-    parking experiments. Do not silently move tasks/code to better-borg-c or
+    parking experiments. Do not silently move tasks/code to patched-borg-c or
     independent borg-rs, poll Rust or dispatch a Rust worker. Parent reviews
     scope labels; parking/unapplying a carry is never a fixed-bug closure.
 

@@ -15,7 +15,7 @@ This session owns its own defects, applicable verified source correction
 adoption/C-to-TS translation from reviewed native milestones, targeted regressions
 and basic run/death/stall records. For C work read [the milestone contract](docs/C-MILESTONE-ADOPTION.md)
 and [landing203](https://github.com/diegoami/mandos/issues/203): one adoption issue
-per reviewed immutable better-borg-c milestone, not per-source C mirrors. The
+per reviewed immutable patched-borg-c milestone, not per-source C mirrors. The
 port-first gate must pass before any new C milestone code. Strategy research, broad cohorts, stage/save ladders and advanced
 analysis/trainer/export work are parked; preserve their code/evidence/branches.
 Prefer the unpatched published engine. A carry requires a demonstrated necessary
@@ -25,7 +25,7 @@ It does not implement upstream Neo Borg, Neo engine or native C repairs.
 
 Port defects and their fix branches live in diegoami/neo-angband-borg-mod-tracker
 (`../neo-angband-borg-mod-tracker`). C Borg, Angband game and Neo engine defects
-live in diegoami/neo-angband-tracker (`../neo-angband-tracker`). Native better-borg-c owns reviewed C milestones and
+live in diegoami/neo-angband-tracker (`../neo-angband-tracker`). Native patched-borg-c owns reviewed C milestones and
 its per-bug upstream follow-up; original C-source links remain secondary provenance
 in Mandos's milestone record. Keep engine/port and Mandos-owned integration tasks
 distinct, with named package/plugin/lab consumer receipts.
@@ -46,4 +46,4 @@ Read the current bug and relevant source/action comments, including edits.
 The advanced death-session contract in docs/deaths/DISCUSSIONS.md is preserved
 optional reference, not a routine task or default-upgrade gate. ACK is not
 resolution; no unattended monitoring is implied. Future experiments need their
-own authorized better-borg-c/borg-rs session; no automatic code/task migration. See docs/process.md for the gate and adoption loop.
+own authorized patched-borg-c/borg-rs session; no automatic code/task migration. See docs/process.md for the gate and adoption loop.

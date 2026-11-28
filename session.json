@@ -21,7 +21,7 @@
   },
   "c_adoption": {
     "policy": "docs/C-MILESTONE-ADOPTION.md",
-    "producer_repository": "diegoami/better-borg-c",
+    "producer_repository": "diegoami/patched-borg-c",
     "landing_issue": "https://github.com/diegoami/mandos/issues/203",
     "unit": "reviewed immutable native milestone",
     "per_source_issue_mirrors": false,

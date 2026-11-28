@@ -45,7 +45,7 @@ The review must contain:
    blocker is considered resolved; no source edits performed by the reviewer.
 7. **Residual risks/open questions:** inherited failures versus rework issues,
    ambiguous historical references, future automation/intake limits and any
-   optional better-borg-c design concerns. Clearly distinguish implemented
+   optional patched-borg-c design concerns. Clearly distinguish implemented
    structure from the future product convention that was only discussed.
 
 APPROVED is appropriate only if no blocking correctness/ownership/bootstrap/

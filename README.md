@@ -1,7 +1,7 @@
 # Mandos
 
 Mandos is a **bug-fix consumer for the Neo Angband Borg**. It adopts verified
-port and engine corrections, follows reviewed better-borg-c C milestones with
+port and engine corrections, follows reviewed patched-borg-c C milestones with
 independent TypeScript translations, and keeps producer/consumer proof traceable.
 Existing class/race choices and controller behavior remain; this repository is
 not the active platform for strategy research or experimental performance work.
@@ -44,7 +44,7 @@ Start an agent at [AGENTS](AGENTS.md), [RULES](RULES.md), [PLAN](PLAN.md) and
 - Engine/C tracker: original C Borg, Angband game and Neo engine source defects.
 - Neo Borg mod tracker: faithful TypeScript port defects and source proposals.
 - Mandos: applicable consumer corrections, its own bugs and verified integration.
-- better-borg-c: independent native consumer, reviewed C milestone producer and
+- patched-borg-c: independent native consumer, reviewed C milestone producer and
   owner of its per-bug upstream/adoption status; experiments only when owner-directed.
 
 Canonical original-C defects remain in the engine/C tracker. Mandos consumes
@@ -53,7 +53,7 @@ translations stay here, not in the fidelity-only port. Completing a milestone
 means ADOPTED by Mandos, not that every C defect is fixed upstream.
 borg-rs is independent and reports directly to our C board; no Rust polling,
 dispatch, code transfer or issue migration is implied. Future experimental work
-belongs in a separately authorized better-borg-c or borg-rs session, not this queue.
+belongs in a separately authorized patched-borg-c or borg-rs session, not this queue.
 
 [Controls](docs/README.md), [adoption process](docs/process.md),
 [source ownership](docs/UPSTREAM.md), [patch ledger](patches/README.md),

@@ -10,7 +10,7 @@ reviewed milestone coverage by itself.
 
 - [neo-angband-tracker](https://github.com/diegoami/neo-angband-tracker/issues)
   remains canonical for original-C defects, source evidence and proposals.
-- [better-borg-c](https://github.com/diegoami/better-borg-c) applies/reviews native
+- [patched-borg-c](https://github.com/diegoami/patched-borg-c) applies/reviews native
   fixes and maintains its per-bug upstream/adoption status. Its reviewed immutable
   milestones are Mandos's C producer; its moving main is not a review verdict.
 - Mandos assesses/translates applicable behavior from a **reviewed, pinned native
@@ -31,11 +31,11 @@ issues, or dispatch Rust work. The native sessions remain independently owned.
 
 | Native target | Immutable runtime and scope | Required review/follow-up references |
 | --- | --- | --- |
-| M2 foundation | [2675d198e4c3fcb1c69ee63ef25a2b6ac27ab96f](https://github.com/diegoami/better-borg-c/tree/2675d198e4c3fcb1c69ee63ef25a2b6ac27ab96f), patches0001–0007 | [Approved review](https://github.com/diegoami/better-borg-c/issues/38#issuecomment-6705894080). |
-| M3 cumulative target | [702f091f6ac06cae1014df2f85ac218be0189813](https://github.com/diegoami/better-borg-c/tree/702f091f6ac06cae1014df2f85ac218be0189813), delta0008–0034, cumulative34 | [Approved-with-findings review](https://github.com/diegoami/better-borg-c/issues/128#issuecomment-6705894431); [follow-up130](https://github.com/diegoami/better-borg-c/issues/130), [PR131](https://github.com/diegoami/better-borg-c/pull/131), corrected metadata [8a8d66fea70d853102104d9013bc177a80099e43](https://github.com/diegoami/better-borg-c/tree/8a8d66fea70d853102104d9013bc177a80099e43). |
+| M2 foundation | [2675d198e4c3fcb1c69ee63ef25a2b6ac27ab96f](https://github.com/diegoami/patched-borg-c/tree/2675d198e4c3fcb1c69ee63ef25a2b6ac27ab96f), patches0001–0007 | [Approved review](https://github.com/diegoami/patched-borg-c/issues/38#issuecomment-6705894080). |
+| M3 cumulative target | [702f091f6ac06cae1014df2f85ac218be0189813](https://github.com/diegoami/patched-borg-c/tree/702f091f6ac06cae1014df2f85ac218be0189813), delta0008–0034, cumulative34 | [Approved-with-findings review](https://github.com/diegoami/patched-borg-c/issues/128#issuecomment-6705894431); [follow-up130](https://github.com/diegoami/patched-borg-c/issues/130), [PR131](https://github.com/diegoami/patched-borg-c/pull/131), corrected metadata [8a8d66fea70d853102104d9013bc177a80099e43](https://github.com/diegoami/patched-borg-c/tree/8a8d66fea70d853102104d9013bc177a80099e43). |
 
 The8a8 follow-up changes no src/lib runtime relative to702f and fixes review
-findings/evidence records; its [pinned34-entry ledger](https://github.com/diegoami/better-borg-c/blob/8a8d66fea70d853102104d9013bc177a80099e43/patches/series.json#L1)
+findings/evidence records; its [pinned34-entry ledger](https://github.com/diegoami/patched-borg-c/blob/8a8d66fea70d853102104d9013bc177a80099e43/patches/series.json#L1)
 is the metadata reference. The review is native consumer/code evidence, not
 upstream acceptance or proof of TypeScript applicability. Later native main
 patches, individual carry PRs, strategies and tools are outside this target
@@ -94,7 +94,7 @@ parity/API dependency needs an explicit disposition, not a silent exemption.
    verified. That means Mandos adopted the reviewed milestone behavior; it does
    **not** mean each original C source defect is fixed upstream. Do not keep the
    adoption issue open solely for native/source upstream status. Native per-bug
-   follow-up remains with better-borg-c and the canonical source tracker.
+   follow-up remains with patched-borg-c and the canonical source tracker.
 
 Per-fix code/units/tests remain even though per-source Mandos issues no longer
 serve as the queue. Concrete new Mandos defects still get their own issues.
@@ -113,7 +113,7 @@ local maintenance/removal records independent of adoption-issue closure.
 The [current TS ledger](../patches/c-translations/README.md) links eight already
 independently proved TS units to their reviewed native producer units. This is
 existing coverage, not a completed34-fix audit. Enlightenment is an explicit
-**grandfathered existing verified TS unit**: [native157](https://github.com/diegoami/better-borg-c/issues/157)
+**grandfathered existing verified TS unit**: [native157](https://github.com/diegoami/patched-borg-c/issues/157)
 has now been applied natively after that reviewed34-entry target. Its native
 adoption does not make it part of reviewed M3 or authorize new Mandos code.
 Keep the existing TS code/proof/unit intact; reconcile its producer in a future

@@ -53,7 +53,7 @@ The live board stays authoritative, not this dated recommendation snapshot.
 | [180](https://github.com/diegoami/mandos/issues/180) beta.3 adoption | Keep active owner priority | Qualify stock published beta.3 first, engine carries only if required, preserve C7, optionalize advanced replay and verify the chosen default. |
 | [181](https://github.com/diegoami/mandos/issues/181) this scope change | Active scoped maintenance | Review/apply documentation and parent triage, integrate with180. Close this task only after that scope delivery, not as a claim other bugs are fixed. |
 
-No issue/task/code is automatically migrated to better-borg-c or borg-rs.
+No issue/task/code is automatically migrated to patched-borg-c or borg-rs.
 The documentation worker changed only181's own body when the owner replaced the
 432-only assumption with stock-engine preference. Parent applies the approved dispositions; existing evidence/source/consumer
 lifecycle remains intact. This worker still changes no other task state.

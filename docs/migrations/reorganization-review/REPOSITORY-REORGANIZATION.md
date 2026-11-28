@@ -109,7 +109,7 @@ future direct reports into our C tracker. It must not assume a bug file will
 remain the permanent interface. Source URLs/commits/CBUG IDs, evidence levels
 and duplicate checks survive a file-to-issues transition.
 
-### 2.5 Future `better-borg-c` — agreed consumer convention, not created
+### 2.5 Future `patched-borg-c` — agreed consumer convention, not created
 
 The owner raised a future maintained native-C Borg containing fixes and its
 own improvements. The recommendation was a separate **product/consumer** repo
@@ -120,7 +120,7 @@ through the tracker fork's isolated branches. No such repo/branch was created.
 
 The owner agreed it would follow the same connected-source/consumer convention:
 canonical C issue in neo-angband-tracker; linked native-C consumer issue in
-better-borg-c; carried/open when fixed only on its side; fixed/closed only after
+patched-borg-c; carried/open when fixed only on its side; fixed/closed only after
 upstream correction plus verified downstream adoption. Its own improvements
 and regressions belong in its own board. It consumes C directly, rather than
 performing a C→TS/Rust translation, and has no need to consume Neo engine fixes.
@@ -136,7 +136,7 @@ flowchart TD
   CP --> M[Mandos: applicable C Borg to TS translation and carry]
   NE --> M
   CP --> RC[borg-rs: independent Rust translation/adoption]
-  CP --> BC[Future better-borg-c: native C adoption]
+  CP --> BC[Future patched-borg-c: native C adoption]
   P[neo-angband-borg-mod-tracker: C-fidelity port repairs] --> M
   CP -.->|"Another contributor may copy/submit; our C posting is paused"| A["Angband upstream correction"]
   P --> NM[Appropriate Neo mod upstream proposal]
@@ -539,7 +539,7 @@ Mandos150 retain runtime-boundary attribution; other pending source proposals
 retain their original state and named consumer receipts. The source sessions
 work their own queues after owner direction/review, without global C-vs-port
 queue coupling. New borg-rs changes are classified on intake, not automatically
-imported as proved C bugs. No future better-borg-c product was created.
+imported as proved C bugs. No future patched-borg-c product was created.
 
 ### Independent reviewer output contract
 
